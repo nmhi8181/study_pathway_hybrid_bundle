@@ -1,0 +1,28 @@
+{
+  "splitter": "stratified",
+  "folds": 3,
+  "fold_results": [
+    {
+      "fold": 1,
+      "val_accuracy": 0.5778180719250529,
+      "val_macro_f1": 0.36086711834108576,
+      "epochs_ran": 19
+    },
+    {
+      "fold": 2,
+      "val_accuracy": 0.6068298579631308,
+      "val_macro_f1": 0.4341681898032356,
+      "epochs_ran": 31
+    },
+    {
+      "fold": 3,
+      "val_accuracy": 0.5886974916893322,
+      "val_macro_f1": 0.38755042784846105,
+      "epochs_ran": 27
+    }
+  ],
+  "mean_val_accuracy": 0.5911151405258387,
+  "std_val_accuracy": 0.011966751207750573,
+  "mean_val_macro_f1": 0.3941952453309274,
+  "std_val_macro_f1": 0.03029165967618005
+}

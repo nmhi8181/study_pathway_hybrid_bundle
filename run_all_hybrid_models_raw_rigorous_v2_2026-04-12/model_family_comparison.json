@@ -1,0 +1,58 @@
+[
+  {
+    "model_family": "hybrid_tcn_lstm",
+    "status": "completed",
+    "test_accuracy": 0.5656728444802579,
+    "test_macro_f1": 0.10086248112496475,
+    "cv_mean_val_accuracy": 0.573788657197542,
+    "cv_mean_val_macro_f1": 0.11674158545020391,
+    "cv_std_val_accuracy": 0.015907897661385017,
+    "cv_std_val_macro_f1": 0.009470318857449258,
+    "epochs_last_run": 10,
+    "temporal_pair_count": 3,
+    "temporal_pairs": "CC, CR, ENG",
+    "removed_classes": "INDUSTRIAL CONTROL AND AUTOMATION ENGINEERING, TEXTILE ENGINEERING"
+  },
+  {
+    "model_family": "ft_transformer_gru_attention",
+    "status": "completed",
+    "test_accuracy": 0.5503626107977437,
+    "test_macro_f1": 0.2832178851137286,
+    "cv_mean_val_accuracy": 0.5379268661226957,
+    "cv_mean_val_macro_f1": 0.1366097007237487,
+    "cv_std_val_accuracy": 0.00613907484041207,
+    "cv_std_val_macro_f1": 0.019342319157758383,
+    "epochs_last_run": 10,
+    "temporal_pair_count": 3,
+    "temporal_pairs": "CC, CR, ENG",
+    "removed_classes": "INDUSTRIAL CONTROL AND AUTOMATION ENGINEERING, TEXTILE ENGINEERING"
+  },
+  {
+    "model_family": "xgboost_temporal_gru",
+    "status": "completed",
+    "test_accuracy": 0.42868654311039484,
+    "test_macro_f1": 0.03158488437676255,
+    "cv_mean_val_accuracy": 0.4291326684799033,
+    "cv_mean_val_macro_f1": 0.03211191190204792,
+    "cv_std_val_accuracy": 0.0008547679434107522,
+    "cv_std_val_macro_f1": 0.0007568749119455995,
+    "epochs_last_run": 10,
+    "temporal_pair_count": 3,
+    "temporal_pairs": "CC, CR, ENG",
+    "removed_classes": "INDUSTRIAL CONTROL AND AUTOMATION ENGINEERING, TEXTILE ENGINEERING"
+  },
+  {
+    "model_family": "deepfm_temporal_tcn",
+    "status": "completed",
+    "test_accuracy": 0.5374697824335214,
+    "test_macro_f1": 0.13524100524879912,
+    "cv_mean_val_accuracy": 0.5303717135086129,
+    "cv_mean_val_macro_f1": 0.10459062068627807,
+    "cv_std_val_accuracy": 0.004916463923405803,
+    "cv_std_val_macro_f1": 0.007541989673876841,
+    "epochs_last_run": 10,
+    "temporal_pair_count": 3,
+    "temporal_pairs": "CC, CR, ENG",
+    "removed_classes": "INDUSTRIAL CONTROL AND AUTOMATION ENGINEERING, TEXTILE ENGINEERING"
+  }
+]

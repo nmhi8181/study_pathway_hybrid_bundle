@@ -1,0 +1,5 @@
+model_family,status,note,output_dir,test_accuracy,test_macro_f1,cv_mean_val_accuracy,cv_mean_val_macro_f1,random_search_best_val_accuracy,random_search_best_val_macro_f1
+deepfm_temporal_tcn,completed,,D:\codex\study_pathway_hybrid_bundle\run_all_hybrid_models_2026-04-12\deepfm_temporal_tcn,0.9367445608380338,0.2485008619593148,0.9365367180417045,0.2484271221673551,,
+ft_transformer_gru_attention,completed,,D:\codex\study_pathway_hybrid_bundle\run_all_hybrid_models_2026-04-12\ft_transformer_gru_attention,0.9367445608380338,0.2485008619593148,0.9365367180417045,0.24843391605952148,,
+hybrid_tcn_lstm,completed,,D:\codex\study_pathway_hybrid_bundle\run_all_hybrid_models_2026-04-12\hybrid_tcn_lstm,0.9367445608380338,0.2485008619593148,0.9365367180417045,0.24843391605952148,,
+xgboost_temporal_gru,completed,,D:\codex\study_pathway_hybrid_bundle\run_all_hybrid_models_2026-04-12\xgboost_temporal_gru,0.9057211925866236,0.22865251469507414,0.5481011383096606,0.06411166240740818,,

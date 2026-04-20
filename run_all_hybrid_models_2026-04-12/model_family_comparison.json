@@ -1,0 +1,52 @@
+{
+  "results": [
+    {
+      "model_family": "hybrid_tcn_lstm",
+      "status": "completed",
+      "note": "",
+      "output_dir": "D:\\codex\\study_pathway_hybrid_bundle\\run_all_hybrid_models_2026-04-12\\hybrid_tcn_lstm",
+      "test_accuracy": 0.9367445608380338,
+      "test_macro_f1": 0.2485008619593148,
+      "cv_mean_val_accuracy": 0.9365367180417045,
+      "cv_mean_val_macro_f1": 0.24843391605952148,
+      "random_search_best_val_accuracy": null,
+      "random_search_best_val_macro_f1": null
+    },
+    {
+      "model_family": "ft_transformer_gru_attention",
+      "status": "completed",
+      "note": "",
+      "output_dir": "D:\\codex\\study_pathway_hybrid_bundle\\run_all_hybrid_models_2026-04-12\\ft_transformer_gru_attention",
+      "test_accuracy": 0.9367445608380338,
+      "test_macro_f1": 0.2485008619593148,
+      "cv_mean_val_accuracy": 0.9365367180417045,
+      "cv_mean_val_macro_f1": 0.24843391605952148,
+      "random_search_best_val_accuracy": null,
+      "random_search_best_val_macro_f1": null
+    },
+    {
+      "model_family": "xgboost_temporal_gru",
+      "status": "completed",
+      "note": "",
+      "output_dir": "D:\\codex\\study_pathway_hybrid_bundle\\run_all_hybrid_models_2026-04-12\\xgboost_temporal_gru",
+      "test_accuracy": 0.9057211925866236,
+      "test_macro_f1": 0.22865251469507414,
+      "cv_mean_val_accuracy": 0.5481011383096606,
+      "cv_mean_val_macro_f1": 0.06411166240740818,
+      "random_search_best_val_accuracy": null,
+      "random_search_best_val_macro_f1": null
+    },
+    {
+      "model_family": "deepfm_temporal_tcn",
+      "status": "completed",
+      "note": "",
+      "output_dir": "D:\\codex\\study_pathway_hybrid_bundle\\run_all_hybrid_models_2026-04-12\\deepfm_temporal_tcn",
+      "test_accuracy": 0.9367445608380338,
+      "test_macro_f1": 0.2485008619593148,
+      "cv_mean_val_accuracy": 0.9365367180417045,
+      "cv_mean_val_macro_f1": 0.2484271221673551,
+      "random_search_best_val_accuracy": null,
+      "random_search_best_val_macro_f1": null
+    }
+  ]
+}

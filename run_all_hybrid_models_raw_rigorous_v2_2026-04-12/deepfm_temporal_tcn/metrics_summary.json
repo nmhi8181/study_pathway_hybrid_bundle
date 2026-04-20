@@ -1,0 +1,187 @@
+{
+  "config": {
+    "csv_path": "D:\\codex\\mythesis\\dataset.csv",
+    "output_dir": "D:\\codex\\study_pathway_hybrid_bundle\\run_all_hybrid_models_raw_rigorous_v2_2026-04-12\\deepfm_temporal_tcn",
+    "model_family": "deepfm_temporal_tcn",
+    "compare_model_families": false,
+    "seed": 42,
+    "test_size": 0.2,
+    "val_size": 0.15,
+    "min_class_samples": 2,
+    "batch_size": 256,
+    "epochs": 10,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "optimizer": "adamw",
+    "momentum": 0.9,
+    "scheduler": "plateau",
+    "scheduler_factor": 0.5,
+    "scheduler_patience": 5,
+    "scheduler_eta_min": 1e-06,
+    "early_stopping_patience": 5,
+    "grad_clip": 1.0,
+    "static_hid_dim": 128,
+    "static_out_dim": 64,
+    "static_dropout": 0.2,
+    "static_n_layers": 1,
+    "static_use_batchnorm": false,
+    "temporal_hid_dim": 64,
+    "temporal_kernel_size": 3,
+    "temporal_n_blocks": 2,
+    "temporal_dropout": 0.1,
+    "temporal_recurrent_type": "LSTM",
+    "temporal_use_batchnorm": false,
+    "temporal_use_layernorm": false,
+    "classifier_hid_dim": 64,
+    "classifier_n_layers": 1,
+    "classifier_use_batchnorm": false,
+    "transformer_layers": 2,
+    "transformer_heads": 4,
+    "transformer_dropout": 0.1,
+    "fm_embed_dim": 32,
+    "xgb_num_boost_round": 200,
+    "run_xgboost": false,
+    "run_fairness": false,
+    "run_random_search": false,
+    "random_search_iterations": 10,
+    "run_cross_validation": true,
+    "cv_folds": 3,
+    "final_retrain_val_size": 0.1,
+    "no_plots": false
+  },
+  "schema": {
+    "target_col": "ACADEMIC_PROGRAM",
+    "group_id": "COD_S11",
+    "sensitive_cols": [
+      "GENDER",
+      "STRATUM",
+      "SISBEN"
+    ],
+    "temporal_pair_bases": [
+      "CC",
+      "CR",
+      "ENG"
+    ],
+    "engineered_temporal_cols": [
+      "CR_change",
+      "CR_ratio",
+      "CC_change",
+      "CC_ratio",
+      "ENG_change",
+      "ENG_ratio"
+    ],
+    "static_cols": [
+      "GENDER",
+      "EDU_FATHER",
+      "EDU_MOTHER",
+      "OCC_FATHER",
+      "OCC_MOTHER",
+      "STRATUM",
+      "SISBEN",
+      "PEOPLE_HOUSE",
+      "INTERNET",
+      "TV",
+      "COMPUTER",
+      "WASHING_MCH",
+      "MIC_OVEN",
+      "CAR",
+      "DVD",
+      "FRESH",
+      "PHONE",
+      "MOBILE",
+      "REVENUE",
+      "JOB",
+      "SCHOOL_NAME",
+      "SCHOOL_NAT",
+      "SCHOOL_TYPE",
+      "MAT_S11",
+      "BIO_S11",
+      "Cod_SPro",
+      "UNIVERSITY",
+      "QR_PRO",
+      "WC_PRO",
+      "FEP_PRO",
+      "G_SC",
+      "PERCENTILE",
+      "2ND_DECILE",
+      "QUARTILE",
+      "SEL",
+      "SEL_IHE"
+    ],
+    "temporal_feature_names": [
+      "CC",
+      "CR",
+      "ENG",
+      "CR_change",
+      "CR_ratio",
+      "CC_change",
+      "CC_ratio",
+      "ENG_change",
+      "ENG_ratio"
+    ]
+  },
+  "dataset": {
+    "train_shape": [
+      8065,
+      50
+    ],
+    "val_shape": [
+      1862,
+      50
+    ],
+    "test_shape": [
+      2482,
+      50
+    ],
+    "used_group_split": false,
+    "removed_minority_classes": [
+      "INDUSTRIAL CONTROL AND AUTOMATION ENGINEERING",
+      "TEXTILE ENGINEERING"
+    ],
+    "final_train_shape": [
+      8934,
+      50
+    ],
+    "final_internal_val_shape": [
+      993,
+      50
+    ],
+    "final_retrain_used_group_split": false
+  },
+  "hybrid_metrics": {
+    "test_loss": 2.008400003435533,
+    "test_accuracy": 0.5374697824335214,
+    "test_macro_f1": 0.13524100524879912
+  },
+  "random_search": null,
+  "cross_validation": {
+    "splitter": "stratified",
+    "folds": 3,
+    "fold_results": [
+      {
+        "fold": 1,
+        "val_accuracy": 0.5270474463584165,
+        "val_macro_f1": 0.09579911073083691,
+        "epochs_ran": 10
+      },
+      {
+        "fold": 2,
+        "val_accuracy": 0.5267452402538532,
+        "val_macro_f1": 0.11421652163603725,
+        "epochs_ran": 10
+      },
+      {
+        "fold": 3,
+        "val_accuracy": 0.537322453913569,
+        "val_macro_f1": 0.10375622969196006,
+        "epochs_ran": 10
+      }
+    ],
+    "mean_val_accuracy": 0.5303717135086129,
+    "std_val_accuracy": 0.004916463923405803,
+    "mean_val_macro_f1": 0.10459062068627807,
+    "std_val_macro_f1": 0.007541989673876841
+  },
+  "xgboost_metrics": null,
+  "fairness_metrics": null
+}

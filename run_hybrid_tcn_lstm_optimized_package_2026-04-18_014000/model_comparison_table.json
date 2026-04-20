@@ -1,0 +1,14 @@
+[
+  {
+    "model":"hybrid_tcn_lstm",
+    "test_accuracy":0.5906526994,
+    "test_macro_f1":0.4339025901,
+    "type":"hybrid"
+  },
+  {
+    "model":"xgboost_baseline",
+    "test_accuracy":0.6132151491,
+    "test_macro_f1":0.40362966,
+    "type":"baseline"
+  }
+]

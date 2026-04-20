@@ -1,0 +1,169 @@
+{
+  "config": {
+    "csv_path": "D:\\codex\\mythesis\\experiments\\section_3_7_cleandataset_full_rerun_2026-04-07\\hybrid_suite\\docs\\cleandataset.csv",
+    "output_dir": "D:\\codex\\study_pathway_hybrid_bundle\\run_all_hybrid_models_2026-04-12\\ft_transformer_gru_attention",
+    "model_family": "ft_transformer_gru_attention",
+    "compare_model_families": true,
+    "seed": 42,
+    "test_size": 0.2,
+    "val_size": 0.15,
+    "min_class_samples": 2,
+    "batch_size": 256,
+    "epochs": 10,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "optimizer": "adamw",
+    "momentum": 0.9,
+    "scheduler": "plateau",
+    "scheduler_factor": 0.5,
+    "scheduler_patience": 5,
+    "scheduler_eta_min": 1e-06,
+    "early_stopping_patience": 5,
+    "grad_clip": 1.0,
+    "static_hid_dim": 128,
+    "static_out_dim": 64,
+    "static_dropout": 0.2,
+    "static_n_layers": 1,
+    "static_use_batchnorm": false,
+    "temporal_hid_dim": 64,
+    "temporal_kernel_size": 3,
+    "temporal_n_blocks": 2,
+    "temporal_dropout": 0.1,
+    "temporal_recurrent_type": "LSTM",
+    "temporal_use_batchnorm": false,
+    "temporal_use_layernorm": false,
+    "classifier_hid_dim": 64,
+    "classifier_n_layers": 1,
+    "classifier_use_batchnorm": false,
+    "transformer_layers": 2,
+    "transformer_heads": 4,
+    "transformer_dropout": 0.1,
+    "fm_embed_dim": 32,
+    "xgb_num_boost_round": 200,
+    "run_xgboost": false,
+    "run_fairness": false,
+    "run_random_search": false,
+    "random_search_iterations": 10,
+    "run_cross_validation": true,
+    "cv_folds": 3,
+    "final_retrain_val_size": 0.1,
+    "no_plots": false
+  },
+  "schema": {
+    "target_col": "ACADEMIC_PROGRAM",
+    "group_id": null,
+    "sensitive_cols": [
+      "GENDER",
+      "STRATUM",
+      "SISBEN"
+    ],
+    "temporal_pair_bases": [],
+    "engineered_temporal_cols": [],
+    "static_cols": [
+      "target_grouped_5class",
+      "target_3class",
+      "GENDER",
+      "EDU_FATHER",
+      "EDU_MOTHER",
+      "OCC_FATHER",
+      "OCC_MOTHER",
+      "STRATUM",
+      "SISBEN",
+      "PEOPLE_HOUSE",
+      "INTERNET",
+      "TV",
+      "COMPUTER",
+      "WASHING_MCH",
+      "MIC_OVEN",
+      "CAR",
+      "DVD",
+      "FRESH",
+      "PHONE",
+      "MOBILE",
+      "REVENUE",
+      "JOB",
+      "SCHOOL_NAT",
+      "SCHOOL_TYPE",
+      "MAT_S11",
+      "CR_S11",
+      "CC_S11",
+      "BIO_S11",
+      "ENG_S11",
+      "SCORE_MEAN",
+      "SCORE_STD",
+      "SCORE_RANGE",
+      "BEST_SCORE",
+      "WORST_SCORE",
+      "STEM_MEAN",
+      "LANGUAGE_CIVIC_MEAN",
+      "MAT_MINUS_ENG",
+      "MAT_MINUS_CR",
+      "BIO_MINUS_MAT"
+    ],
+    "temporal_feature_names": []
+  },
+  "dataset": {
+    "train_shape": [
+      8065,
+      40
+    ],
+    "val_shape": [
+      1862,
+      40
+    ],
+    "test_shape": [
+      2482,
+      40
+    ],
+    "used_group_split": false,
+    "removed_minority_classes": [
+      "INDUSTRIAL CONTROL AND AUTOMATION ENGINEERING",
+      "TEXTILE ENGINEERING"
+    ],
+    "final_train_shape": [
+      8934,
+      40
+    ],
+    "final_internal_val_shape": [
+      993,
+      40
+    ],
+    "final_retrain_used_group_split": false
+  },
+  "hybrid_metrics": {
+    "test_loss": 0.4623602377513452,
+    "test_accuracy": 0.9367445608380338,
+    "test_macro_f1": 0.2485008619593148
+  },
+  "random_search": null,
+  "cross_validation": {
+    "splitter": "stratified",
+    "folds": 3,
+    "fold_results": [
+      {
+        "fold": 1,
+        "val_accuracy": 0.9365367180417045,
+        "val_macro_f1": 0.24838778138212325,
+        "epochs_ran": 7
+      },
+      {
+        "fold": 2,
+        "val_accuracy": 0.9365367180417045,
+        "val_macro_f1": 0.24839650846714348,
+        "epochs_ran": 7
+      },
+      {
+        "fold": 3,
+        "val_accuracy": 0.9365367180417045,
+        "val_macro_f1": 0.24851745832929767,
+        "epochs_ran": 7
+      }
+    ],
+    "mean_val_accuracy": 0.9365367180417045,
+    "std_val_accuracy": 0.0,
+    "mean_val_macro_f1": 0.24843391605952148,
+    "std_val_macro_f1": 5.9180647922314575e-05
+  },
+  "xgboost_metrics": null,
+  "fairness_metrics": null
+}
